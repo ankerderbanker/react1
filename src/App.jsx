@@ -24,7 +24,7 @@ setUsers (data);
 
   return (
     <main className="app">
-     <h1>My first react app hej hej</h1> 
+     <h1>Users</h1> 
 
      <section className="grid"> 
      {users.map(user => (
