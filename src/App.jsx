@@ -1,6 +1,7 @@
 import {useState, useEffect} from "react";
 import './App.css'
 import User from "./components/User"
+import Counter from "./components/counter";
 
 
 
